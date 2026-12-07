@@ -1,0 +1,1730 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kli's Hotel Bali — Modern Art-Inspired Boutique Sanctuary</title>
+  <meta name="description" content="Kli's Hotel Bali adalah hotel butik modern bernuansa seni di Seminyak, Bali. Memadukan kemewahan minimalis, karya seni rupa lokal, dan kehangatan keramahan tropis.">
+  
+  <!-- Favicon Monogram -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%231A1A1A'/><text x='50' y='68' font-family='serif' font-size='56' fill='%23C5A059' text-anchor='middle'>K</text></svg>">
+
+  <!-- Google Fonts: Cormorant Garamond, Playfair Display, Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            kili: {
+              white: '#FFFFFF',
+              soft: '#F8F8F8',
+              sand: '#F4F1EA',
+              charcoal: '#1A1A1A',
+              subtle: '#575757',
+              muted: '#8E8E8E',
+              gold: '#C5A059',
+              goldHover: '#AF8B44',
+              bronze: '#B8860B',
+              border: '#EBEBEB'
+            }
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', 'serif'],
+            serif: ['"Playfair Display"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-white text-kili-charcoal font-sans antialiased selection:bg-[#C5A059]/20 selection:text-kili-charcoal">
+
+  <!-- =========================================================================
+       1. STICKY NAVIGATION BAR
+       ========================================================================= -->
+  <header id="main-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-5 bg-white/80 backdrop-blur-md border-b border-kili-border/60">
+    <div class="max-w-7xl mx-auto px-6 sm:px-8 flex items-center justify-between">
+      
+      <!-- Minimalist Logo -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 border border-kili-gold flex items-center justify-center font-serif text-xl text-kili-gold group-hover:bg-kili-gold group-hover:text-white transition-all duration-300">
+          K
+        </div>
+        <div class="flex flex-col">
+          <span class="font-serif tracking-[0.28em] text-lg font-medium text-kili-charcoal uppercase leading-none">KLI'S</span>
+          <span class="font-sans text-[9px] tracking-[0.35em] text-kili-gold uppercase mt-1">HOTEL • BALI</span>
+        </div>
+      </a>
+
+      <!-- Center Desktop Navigation -->
+      <nav class="hidden lg:flex items-center space-x-9">
+        <a href="#about" class="nav-link text-xs uppercase tracking-[0.2em] font-medium text-kili-subtle hover:text-kili-gold py-1">Art Concept</a>
+        <a href="#rooms" class="nav-link text-xs uppercase tracking-[0.2em] font-medium text-kili-subtle hover:text-kili-gold py-1">Rooms & Suites</a>
+        <a href="#dining" class="nav-link text-xs uppercase tracking-[0.2em] font-medium text-kili-subtle hover:text-kili-gold py-1">Dining</a>
+        <a href="#attractions" class="nav-link text-xs uppercase tracking-[0.2em] font-medium text-kili-subtle hover:text-kili-gold py-1">Local Experience</a>
+        <a href="#gallery" class="nav-link text-xs uppercase tracking-[0.2em] font-medium text-kili-subtle hover:text-kili-gold py-1">Gallery</a>
+        <a href="#reviews" class="nav-link text-xs uppercase tracking-[0.2em] font-medium text-kili-subtle hover:text-kili-gold py-1">Reviews</a>
+        <a href="#location" class="nav-link text-xs uppercase tracking-[0.2em] font-medium text-kili-subtle hover:text-kili-gold py-1">Location</a>
+      </nav>
+
+      <!-- Right CTA & Mobile Toggle -->
+      <div class="flex items-center space-x-4">
+        <!-- Direct WhatsApp Quick Chat (Desktop) -->
+        <a href="https://wa.me/6281234567890?text=Halo%20Kli's%20Hotel%20Bali,%20saya%20ingin%20informasi%20reservasi" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-1.5 text-xs tracking-wider text-kili-subtle hover:text-kili-gold transition-colors">
+          <i data-lucide="message-circle" class="w-4 h-4 text-kili-gold"></i>
+          <span>Concierge</span>
+        </a>
+
+        <!-- High-Contrast Book Now CTA -->
+        <a href="#booking-section" class="btn-gold px-6 py-2.5 text-xs font-semibold uppercase tracking-[0.2em] rounded-none shadow-sm flex items-center gap-2">
+          <span>Book Now</span>
+          <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+        </a>
+
+        <!-- Mobile Menu Hamburger Button -->
+        <button id="mobile-menu-btn" class="lg:hidden p-2 text-kili-charcoal hover:text-kili-gold focus:outline-none" aria-label="Open Mobile Menu">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div id="mobile-menu-drawer" class="fixed inset-y-0 right-0 w-80 bg-white shadow-2xl z-50 transform translate-x-full transition-transform duration-300 ease-in-out flex flex-col p-8 border-l border-kili-border">
+    <div class="flex items-center justify-between pb-6 border-b border-kili-border">
+      <div class="flex flex-col">
+        <span class="font-serif tracking-[0.25em] text-lg font-medium text-kili-charcoal">KLI'S HOTEL</span>
+        <span class="text-[9px] tracking-[0.3em] text-kili-gold uppercase">BALI</span>
+      </div>
+      <button id="close-mobile-menu" class="p-2 text-kili-subtle hover:text-kili-charcoal" aria-label="Close menu">
+        <i data-lucide="x" class="w-6 h-6"></i>
+      </button>
+    </div>
+
+    <nav class="flex flex-col space-y-6 mt-8">
+      <a href="#about" class="mobile-nav-link text-sm font-medium uppercase tracking-[0.2em] text-kili-charcoal hover:text-kili-gold">Art Concept</a>
+      <a href="#rooms" class="mobile-nav-link text-sm font-medium uppercase tracking-[0.2em] text-kili-charcoal hover:text-kili-gold">Rooms & Suites</a>
+      <a href="#dining" class="mobile-nav-link text-sm font-medium uppercase tracking-[0.2em] text-kili-charcoal hover:text-kili-gold">Dining & Lounge</a>
+      <a href="#attractions" class="mobile-nav-link text-sm font-medium uppercase tracking-[0.2em] text-kili-charcoal hover:text-kili-gold">Local Experience</a>
+      <a href="#gallery" class="mobile-nav-link text-sm font-medium uppercase tracking-[0.2em] text-kili-charcoal hover:text-kili-gold">Art Gallery</a>
+      <a href="#reviews" class="mobile-nav-link text-sm font-medium uppercase tracking-[0.2em] text-kili-charcoal hover:text-kili-gold">Guest Reviews</a>
+      <a href="#location" class="mobile-nav-link text-sm font-medium uppercase tracking-[0.2em] text-kili-charcoal hover:text-kili-gold">Location & Contact</a>
+    </nav>
+
+    <div class="mt-auto pt-8 border-t border-kili-border flex flex-col space-y-4">
+      <a href="#booking-section" class="btn-gold w-full text-center py-3 text-xs uppercase tracking-[0.2em] font-semibold">
+        Check Availability
+      </a>
+      <div class="text-xs text-kili-muted text-center">
+        Jl. Kayu Jati No. 88, Seminyak, Bali<br>
+        +62 361 987-654
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- =========================================================================
+         2. HERO SECTION & FLOATING BOOKING WIDGET
+         ========================================================================= -->
+    <section class="relative min-h-[92vh] lg:min-h-screen flex items-center justify-center pt-28 pb-36 lg:pb-32 bg-kili-charcoal">
+      <!-- Full-Screen High-Resolution Architectural Photo -->
+      <div class="absolute inset-0 z-0 overflow-hidden pointer-events-none">
+        <img 
+          src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=2200&q=85" 
+          alt="Kli's Hotel Bali Modern Artistic Interior" 
+          class="w-full h-full object-cover object-center filter brightness-[0.78] contrast-[1.05] scale-105 animate-[pulse_10s_ease-in-out_infinite]"
+        />
+        <!-- Artistic Vignette & Gradient Overlays -->
+        <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-black/40"></div>
+        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-transparent via-black/20 to-black/60"></div>
+      </div>
+
+      <!-- Hero Typography Content -->
+      <div class="relative z-10 max-w-5xl mx-auto px-6 text-center text-white mt-4">
+        
+        <!-- Poetic Sub-tag -->
+        <div class="inline-flex items-center gap-3 mb-6 reveal">
+          <span class="w-8 h-[1px] bg-kili-gold"></span>
+          <span class="sub-tag !text-[#E5C378] tracking-[0.3em]">Art-Inspired Boutique Sanctuary • Seminyak</span>
+          <span class="w-8 h-[1px] bg-kili-gold"></span>
+        </div>
+
+        <!-- Poetic Main Headline (Cormorant Garamond) -->
+        <h1 class="art-heading text-4xl sm:text-6xl md:text-7xl font-light tracking-tight text-white mb-6 reveal reveal-delay-1 max-w-4xl mx-auto">
+          Where Balinese Soul Meets <span class="italic font-normal text-[#E8CA8A]">Contemporary Artistry</span>
+        </h1>
+
+        <!-- Poetic Lead Description -->
+        <p class="font-sans text-sm sm:text-base md:text-lg text-gray-200/90 font-light max-w-2xl mx-auto leading-relaxed mb-10 reveal reveal-delay-2">
+          Sebuah oase intim yang memadukan keindahan arsitektur tropis minimalis, kenyamanan mewah tanpa batas, dan galeri seni rupa lokal yang hidup di jantung Bali.
+        </p>
+
+        <!-- Secondary CTA Links -->
+        <div class="flex flex-wrap items-center justify-center gap-4 sm:gap-6 reveal reveal-delay-3">
+          <a href="#about" class="inline-flex items-center gap-2 text-xs uppercase tracking-[0.22em] text-white/90 hover:text-kili-gold transition-colors py-2 border-b border-white/30 hover:border-kili-gold">
+            <span>Discover The Art Philosophy</span>
+            <i data-lucide="chevron-down" class="w-3.5 h-3.5"></i>
+          </a>
+          <span class="text-white/30">•</span>
+          <a href="#rooms" class="inline-flex items-center gap-2 text-xs uppercase tracking-[0.22em] text-white/90 hover:text-kili-gold transition-colors py-2 border-b border-white/30 hover:border-kili-gold">
+            <span>Explore 18 Curated Suites</span>
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Floating Horizontal Booking Bar (Bottom of Hero) -->
+      <div id="booking-section" class="absolute bottom-6 sm:bottom-8 lg:bottom-10 left-0 right-0 z-30 px-4 sm:px-6">
+        <div class="max-w-6xl mx-auto booking-widget rounded-sm p-4 sm:p-5 lg:p-6 backdrop-blur-md">
+          <form id="hero-booking-form" onsubmit="event.preventDefault();" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-3 lg:gap-4 items-center">
+            
+            <!-- Check-In Date -->
+            <div class="lg:col-span-3 booking-field p-2.5 sm:p-3 rounded border border-gray-200 relative">
+              <label class="block text-[10px] uppercase tracking-[0.2em] font-semibold text-kili-gold mb-1 flex items-center gap-1.5">
+                <i data-lucide="calendar" class="w-3.5 h-3.5"></i>
+                <span>Check-In</span>
+              </label>
+              <input 
+                type="date" 
+                id="booking-checkin" 
+                class="w-full bg-transparent text-sm font-medium text-kili-charcoal cursor-pointer focus:outline-none"
+                required
+              />
+            </div>
+
+            <!-- Check-Out Date -->
+            <div class="lg:col-span-3 booking-field p-2.5 sm:p-3 rounded border border-gray-200 relative">
+              <label class="block text-[10px] uppercase tracking-[0.2em] font-semibold text-kili-gold mb-1 flex items-center gap-1.5">
+                <i data-lucide="calendar-check" class="w-3.5 h-3.5"></i>
+                <span>Check-Out</span>
+              </label>
+              <input 
+                type="date" 
+                id="booking-checkout" 
+                class="w-full bg-transparent text-sm font-medium text-kili-charcoal cursor-pointer focus:outline-none"
+                required
+              />
+            </div>
+
+            <!-- Guests / Rooms Dropdown Selector -->
+            <div id="guests-field-container" class="lg:col-span-2 booking-field p-2.5 sm:p-3 rounded border border-gray-200 relative z-40">
+              <label class="block text-[10px] uppercase tracking-[0.2em] font-semibold text-kili-gold mb-1 flex items-center gap-1.5">
+                <i data-lucide="users" class="w-3.5 h-3.5"></i>
+                <span>Guests & Room</span>
+              </label>
+              <button 
+                type="button" 
+                id="guests-dropdown-btn" 
+                class="w-full text-left text-sm font-medium text-kili-charcoal truncate flex items-center justify-between"
+              >
+                <span id="guests-display-text">2 Tamu, 1 Kamar</span>
+                <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-gray-400"></i>
+              </button>
+
+              <!-- Interactive Dropdown Modal (Opens upwards above the floating bar) -->
+              <div id="guests-dropdown-modal" class="hidden absolute left-0 sm:left-auto right-0 bottom-full mb-3 w-72 bg-white shadow-2xl border border-kili-border p-4 z-50 rounded">
+                <div class="space-y-4">
+                  <!-- Adults -->
+                  <div class="flex items-center justify-between text-sm">
+                    <div>
+                      <p class="font-medium text-kili-charcoal">Dewasa</p>
+                      <p class="text-[11px] text-kili-muted">Usia 13+ th</p>
+                    </div>
+                    <div class="flex items-center gap-3">
+                      <button type="button" onclick="adjustCounter('adults', -1)" class="w-7 h-7 rounded border border-gray-300 flex items-center justify-center text-gray-600 hover:border-kili-gold transition-colors">-</button>
+                      <span id="count-adults" class="w-4 text-center font-medium">2</span>
+                      <button type="button" onclick="adjustCounter('adults', 1)" class="w-7 h-7 rounded border border-gray-300 flex items-center justify-center text-gray-600 hover:border-kili-gold transition-colors">+</button>
+                    </div>
+                  </div>
+                  <!-- Children -->
+                  <div class="flex items-center justify-between text-sm">
+                    <div>
+                      <p class="font-medium text-kili-charcoal">Anak-anak</p>
+                      <p class="text-[11px] text-kili-muted">Usia 0-12 th</p>
+                    </div>
+                    <div class="flex items-center gap-3">
+                      <button type="button" onclick="adjustCounter('children', -1)" class="w-7 h-7 rounded border border-gray-300 flex items-center justify-center text-gray-600 hover:border-kili-gold transition-colors">-</button>
+                      <span id="count-children" class="w-4 text-center font-medium">0</span>
+                      <button type="button" onclick="adjustCounter('children', 1)" class="w-7 h-7 rounded border border-gray-300 flex items-center justify-center text-gray-600 hover:border-kili-gold transition-colors">+</button>
+                    </div>
+                  </div>
+                  <!-- Rooms -->
+                  <div class="flex items-center justify-between text-sm pt-2 border-t border-gray-100">
+                    <div>
+                      <p class="font-medium text-kili-charcoal">Jumlah Kamar</p>
+                      <p class="text-[11px] text-kili-muted">Kamar reservasi</p>
+                    </div>
+                    <div class="flex items-center gap-3">
+                      <button type="button" onclick="adjustCounter('rooms', -1)" class="w-7 h-7 rounded border border-gray-300 flex items-center justify-center text-gray-600 hover:border-kili-gold transition-colors">-</button>
+                      <span id="count-rooms" class="w-4 text-center font-medium">1</span>
+                      <button type="button" onclick="adjustCounter('rooms', 1)" class="w-7 h-7 rounded border border-gray-300 flex items-center justify-center text-gray-600 hover:border-kili-gold transition-colors">+</button>
+                    </div>
+                  </div>
+                  <!-- Done Button -->
+                  <div class="pt-3 border-t border-gray-100 flex items-center justify-between">
+                    <span class="text-[11px] text-kili-muted">Pilihan otomatis tersimpan</span>
+                    <button type="button" id="close-guests-dropdown-btn" class="text-xs font-semibold uppercase tracking-wider text-kili-gold hover:text-kili-goldHover px-3 py-1 bg-kili-gold/10 rounded">
+                      Selesai
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Promo Code Input -->
+            <div class="lg:col-span-2 booking-field p-2.5 sm:p-3 rounded border border-gray-200 relative">
+              <label class="block text-[10px] uppercase tracking-[0.2em] font-semibold text-kili-gold mb-1 flex items-center gap-1.5">
+                <i data-lucide="tag" class="w-3.5 h-3.5"></i>
+                <span>Kode Promo</span>
+              </label>
+              <input 
+                type="text" 
+                id="booking-promo" 
+                placeholder="misal: KLISART15" 
+                class="w-full bg-transparent text-sm font-medium uppercase text-kili-charcoal placeholder:normal-case placeholder:text-gray-400 focus:outline-none"
+              />
+            </div>
+
+            <!-- Submit Button (Check Availability) -->
+            <div class="sm:col-span-2 lg:col-span-2">
+              <button 
+                type="button" 
+                id="btn-check-availability" 
+                class="btn-gold w-full py-3.5 px-4 text-xs font-semibold uppercase tracking-[0.2em] text-white flex items-center justify-center gap-2"
+              >
+                <span>Check Availability</span>
+                <i data-lucide="search" class="w-4 h-4"></i>
+              </button>
+            </div>
+
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         3. ABOUT / ART CONCEPT SECTION (Asymmetric Layout)
+         ========================================================================= -->
+    <section id="about" class="py-24 sm:py-32 bg-kili-white relative overflow-hidden">
+      <!-- Ambient background decoration -->
+      <div class="absolute -top-32 -left-32 w-96 h-96 bg-kili-soft rounded-full filter blur-3xl opacity-60 pointer-events-none"></div>
+
+      <div class="max-w-7xl mx-auto px-6 sm:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+          
+          <!-- Left Column: Philosophy Text -->
+          <div class="lg:col-span-6 space-y-6 reveal">
+            
+            <div class="flex items-center gap-3">
+              <span class="sub-tag">The Art Philosophy</span>
+              <span class="line-accent"></span>
+            </div>
+
+            <h2 class="art-heading text-3xl sm:text-4xl md:text-5xl text-kili-charcoal leading-tight">
+              A Living Sanctuary of Modern Art and Balinese Soul
+            </h2>
+
+            <p class="text-kili-subtle leading-relaxed text-base sm:text-lg font-light">
+              Terinspirasi dari semangat artistik perjumpaan budaya, <strong>Kli's Hotel Bali</strong> diciptakan bukan sekadar sebagai tempat beristirahat, melainkan sebagai ruang kontemplasi yang hidup. Kami merayakan dialog intim antara estetika minimalis kontemporer dan kearifan seni rupa Bali yang adiluhung.
+            </p>
+
+            <p class="text-kili-subtle leading-relaxed text-sm sm:text-base font-light">
+              Setiap sudut lobi, koridor, hingga kamar privat dikurasi dengan cermat bersama perupa, pemahat, dan perajin lokal dari Ubud, Gianyar, dan Sanur. Anda akan menemukan karya seni instalasi berbahan batu andesit vulkanik, tekstil tenun tangan berpewarna alami, serta kanvas ekspresionis yang menghadirkan ketenangan jiwa.
+            </p>
+
+            <!-- Curator Quote Card -->
+            <div class="p-6 bg-kili-soft border-l-2 border-kili-gold rounded-r-sm space-y-3 mt-6">
+              <p class="font-display italic text-lg sm:text-xl text-kili-charcoal leading-snug">
+                "Bagi kami, seni bukanlah sekadar hiasan di dinding kamar, melainkan napas yang mengalir dalam tekstur kayu, bayangan cahaya matahari tropis, dan keheningan ruang Anda."
+              </p>
+              <div class="flex items-center justify-between text-xs text-kili-muted uppercase tracking-widest pt-2">
+                <span class="font-medium text-kili-charcoal">Wayan Suarjana</span>
+                <span>Curator in Residence</span>
+              </div>
+            </div>
+
+            <!-- Key Metric Highlights -->
+            <div class="grid grid-cols-3 gap-6 pt-6 border-t border-kili-border">
+              <div>
+                <p class="font-serif text-3xl sm:text-4xl text-kili-gold font-light">42+</p>
+                <p class="text-[11px] uppercase tracking-wider text-kili-muted mt-1 font-medium">Original Artworks</p>
+              </div>
+              <div>
+                <p class="font-serif text-3xl sm:text-4xl text-kili-gold font-light">18</p>
+                <p class="text-[11px] uppercase tracking-wider text-kili-muted mt-1 font-medium">Bespoke Suites</p>
+              </div>
+              <div>
+                <p class="font-serif text-3xl sm:text-4xl text-kili-gold font-light">100%</p>
+                <p class="text-[11px] uppercase tracking-wider text-kili-muted mt-1 font-medium">Sustainable Teak</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Right Column: Asymmetric 2-Photo Collage with Golden Accent Frame -->
+          <div class="lg:col-span-6 relative reveal reveal-delay-2">
+            <div class="relative max-w-lg mx-auto lg:max-w-none">
+              
+              <!-- Photo 1: Large Primary Image (Contemporary Architecture & Lobby) -->
+              <div class="relative z-10 w-4/5 ml-auto overflow-hidden shadow-2xl rounded-sm collage-frame">
+                <img 
+                  src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1200&q=85" 
+                  alt="Kli's Hotel Artistic Lounge Interior" 
+                  class="w-full h-[400px] sm:h-[480px] object-cover hover:scale-105 transition-transform duration-700"
+                />
+              </div>
+
+              <!-- Photo 2: Secondary Overlapping Image (Local Balinese Stone Sculpture Detail) -->
+              <div class="absolute -bottom-10 -left-4 sm:left-4 z-20 w-3/5 overflow-hidden shadow-2xl rounded-sm border-4 border-white">
+                <img 
+                  src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=800&q=85" 
+                  alt="Handcrafted Stone Sculpture & Balinese Art Detail" 
+                  class="w-full h-[260px] sm:h-[300px] object-cover hover:scale-105 transition-transform duration-700"
+                />
+              </div>
+
+              <!-- Floating Curator Seal / Badge -->
+              <div class="absolute -top-6 left-6 z-30 bg-white p-4 shadow-xl border border-kili-border rounded-none flex items-center gap-3">
+                <i data-lucide="award" class="w-8 h-8 text-kili-gold"></i>
+                <div class="text-left">
+                  <p class="text-[10px] uppercase tracking-[0.2em] font-semibold text-kili-charcoal">Curated Art Space</p>
+                  <p class="text-[11px] text-kili-gold">Bali Contemporary Award 2026</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         4. ROOMS & SUITES SHOWCASE (Carousel/Grid 3-4 Columns)
+         ========================================================================= -->
+    <section id="rooms" class="py-24 sm:py-32 bg-kili-soft relative">
+      <div class="max-w-7xl mx-auto px-6 sm:px-8">
+        
+        <!-- Section Header -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6 reveal">
+          <div class="space-y-3 max-w-2xl">
+            <div class="flex items-center gap-3">
+              <span class="sub-tag">Curated Sanctuaries</span>
+              <span class="line-accent"></span>
+            </div>
+            <h2 class="art-heading text-3xl sm:text-4xl md:text-5xl text-kili-charcoal">
+              Rooms & Suites Designed for the Senses
+            </h2>
+            <p class="text-kili-subtle text-base font-light">
+              Setiap kamar menyajikan kanvas pribadi berhiaskan karya seni lokal orisinil, material kayu jati alami, dan fasilitas modern berstandar tertinggi.
+            </p>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <span class="text-xs uppercase tracking-widest text-kili-muted">Direct Booking Perks:</span>
+            <span class="badge-gold text-xs px-3 py-1 font-medium">Free Airport Transfer & Afternoon Tea</span>
+          </div>
+        </div>
+
+        <!-- Room Cards Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          
+          <!-- Room Card 1: Superior Art Room -->
+          <div class="room-card bg-white border border-kili-border rounded-sm overflow-hidden flex flex-col reveal">
+            <!-- Room Image Container -->
+            <div class="room-img-container relative h-64 overflow-hidden">
+              <img 
+                src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1000&q=85" 
+                alt="Superior Art Room Interior" 
+                class="w-full h-full object-cover"
+              />
+              <div class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-3 py-1 text-[10px] uppercase tracking-widest font-semibold text-kili-charcoal">
+                Courtyard View
+              </div>
+            </div>
+
+            <!-- Card Content -->
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-2">
+                  <h3 class="font-serif text-xl text-kili-charcoal font-medium">Superior Art Room</h3>
+                  <span class="text-xs text-kili-gold font-semibold">32 m²</span>
+                </div>
+                <p class="text-xs text-kili-subtle mb-4 line-clamp-2 font-light">
+                  Studio intim bernuansa galeri dengan pencahayaan hangat, karya seni lukis kanvas lokal, dan tempat tidur king yang menenangkan.
+                </p>
+
+                <!-- Minimalist Icon Amenities Grid -->
+                <div class="grid grid-cols-3 gap-2 py-3 border-y border-kili-border/70 text-[11px] text-kili-subtle mb-6">
+                  <div class="flex items-center gap-1.5" title="Maksimal 2 Tamu">
+                    <i data-lucide="user" class="w-3.5 h-3.5 text-kili-gold"></i>
+                    <span>2 Tamu</span>
+                  </div>
+                  <div class="flex items-center gap-1.5" title="King / Twin Bed">
+                    <i data-lucide="bed" class="w-3.5 h-3.5 text-kili-gold"></i>
+                    <span>King Bed</span>
+                  </div>
+                  <div class="flex items-center gap-1.5" title="Wi-Fi Berkecepatan Tinggi">
+                    <i data-lucide="wifi" class="w-3.5 h-3.5 text-kili-gold"></i>
+                    <span>Fast Wi-Fi</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Price & Actions -->
+              <div class="pt-2">
+                <div class="flex items-baseline justify-between mb-4">
+                  <span class="text-xs text-kili-muted uppercase tracking-wider">Mulai Dari</span>
+                  <div>
+                    <span class="font-serif text-2xl text-kili-charcoal font-semibold">IDR 1.250.000</span>
+                    <span class="text-xs text-kili-muted">/malam</span>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-2">
+                  <button 
+                    onclick="openRoomModal('superior')" 
+                    class="btn-outline-gold py-2.5 px-3 text-xs uppercase tracking-widest font-semibold text-center"
+                  >
+                    View Details
+                  </button>
+                  <button 
+                    onclick="openBookingModal('superior')" 
+                    class="btn-gold py-2.5 px-3 text-xs uppercase tracking-widest font-semibold text-center"
+                  >
+                    Book Room
+                  </button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Room Card 2: Deluxe Art Suite (Featured / Most Popular) -->
+          <div class="room-card bg-white border-2 border-kili-gold/40 rounded-sm overflow-hidden flex flex-col relative shadow-md reveal reveal-delay-1">
+            <!-- Featured Ribbon -->
+            <div class="absolute top-4 right-4 z-10 bg-kili-gold text-white text-[10px] uppercase tracking-widest px-3 py-1 font-semibold shadow-sm">
+              Most Popular
+            </div>
+
+            <!-- Room Image Container -->
+            <div class="room-img-container relative h-64 overflow-hidden">
+              <img 
+                src="https://images.unsplash.com/photo-1591088398332-8a7791972843?auto=format&fit=crop&w=1000&q=85" 
+                alt="Deluxe Art Suite with Terrazzo Bathtub" 
+                class="w-full h-full object-cover"
+              />
+              <div class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-3 py-1 text-[10px] uppercase tracking-widest font-semibold text-kili-charcoal">
+                Balcony & Garden
+              </div>
+            </div>
+
+            <!-- Card Content -->
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-2">
+                  <h3 class="font-serif text-xl text-kili-charcoal font-medium">Deluxe Art Suite</h3>
+                  <span class="text-xs text-kili-gold font-semibold">48 m²</span>
+                </div>
+                <p class="text-xs text-kili-subtle mb-4 line-clamp-2 font-light">
+                  Suite lapang dengan bak mandi teraso bundar buatan tangan, balkon privat dengan daybed tropis, dan instalasi keramik eksklusif.
+                </p>
+
+                <!-- Minimalist Icon Amenities Grid -->
+                <div class="grid grid-cols-3 gap-2 py-3 border-y border-kili-border/70 text-[11px] text-kili-subtle mb-6">
+                  <div class="flex items-center gap-1.5" title="Maksimal 3 Tamu">
+                    <i data-lucide="users" class="w-3.5 h-3.5 text-kili-gold"></i>
+                    <span>2+1 Tamu</span>
+                  </div>
+                  <div class="flex items-center gap-1.5" title="Bak Mandi Teraso">
+                    <i data-lucide="bath" class="w-3.5 h-3.5 text-kili-gold"></i>
+                    <span>Terrazzo Tub</span>
+                  </div>
+                  <div class="flex items-center gap-1.5" title="Espresso Bar">
+                    <i data-lucide="coffee" class="w-3.5 h-3.5 text-kili-gold"></i>
+                    <span>illy Coffee</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Price & Actions -->
+              <div class="pt-2">
+                <div class="flex items-baseline justify-between mb-4">
+                  <span class="text-xs text-kili-muted uppercase tracking-wider">Mulai Dari</span>
+                  <div>
+                    <span class="font-serif text-2xl text-kili-charcoal font-semibold">IDR 1.850.000</span>
+                    <span class="text-xs text-kili-muted">/malam</span>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-2">
+                  <button 
+                    onclick="openRoomModal('deluxe')" 
+                    class="btn-outline-gold py-2.5 px-3 text-xs uppercase tracking-widest font-semibold text-center"
+                  >
+                    View Details
+                  </button>
+                  <button 
+                    onclick="openBookingModal('deluxe')" 
+                    class="btn-gold py-2.5 px-3 text-xs uppercase tracking-widest font-semibold text-center"
+                  >
+                    Book Room
+                  </button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Room Card 3: Executive Sanctuary Suite -->
+          <div class="room-card bg-white border border-kili-border rounded-sm overflow-hidden flex flex-col reveal reveal-delay-2">
+            <!-- Room Image Container -->
+            <div class="room-img-container relative h-64 overflow-hidden">
+              <img 
+                src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=1000&q=85" 
+                alt="Executive Sanctuary Suite with Plunge Pool" 
+                class="w-full h-full object-cover"
+              />
+              <div class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-3 py-1 text-[10px] uppercase tracking-widest font-semibold text-kili-charcoal">
+                Private Plunge Pool
+              </div>
+            </div>
+
+            <!-- Card Content -->
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-2">
+                  <h3 class="font-serif text-xl text-kili-charcoal font-medium">Executive Sanctuary Suite</h3>
+                  <span class="text-xs text-kili-gold font-semibold">75 m²</span>
+                </div>
+                <p class="text-xs text-kili-subtle mb-4 line-clamp-2 font-light">
+                  Keanggunan arsitektur tropis dengan kolam renang pribadi batu hitam andesit, ruang tamu terpisah, dan layanan butler eksklusif 24 jam.
+                </p>
+
+                <!-- Minimalist Icon Amenities Grid -->
+                <div class="grid grid-cols-3 gap-2 py-3 border-y border-kili-border/70 text-[11px] text-kili-subtle mb-6">
+                  <div class="flex items-center gap-1.5" title="Private Plunge Pool">
+                    <i data-lucide="waves" class="w-3.5 h-3.5 text-kili-gold"></i>
+                    <span>Plunge Pool</span>
+                  </div>
+                  <div class="flex items-center gap-1.5" title="Layanan Butler">
+                    <i data-lucide="sparkles" class="w-3.5 h-3.5 text-kili-gold"></i>
+                    <span>24h Butler</span>
+                  </div>
+                  <div class="flex items-center gap-1.5" title="Koleksi Seni Kurasi">
+                    <i data-lucide="palette" class="w-3.5 h-3.5 text-kili-gold"></i>
+                    <span>Art Gallery</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Price & Actions -->
+              <div class="pt-2">
+                <div class="flex items-baseline justify-between mb-4">
+                  <span class="text-xs text-kili-muted uppercase tracking-wider">Mulai Dari</span>
+                  <div>
+                    <span class="font-serif text-2xl text-kili-charcoal font-semibold">IDR 3.200.000</span>
+                    <span class="text-xs text-kili-muted">/malam</span>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-2">
+                  <button 
+                    onclick="openRoomModal('executive')" 
+                    class="btn-outline-gold py-2.5 px-3 text-xs uppercase tracking-widest font-semibold text-center"
+                  >
+                    View Details
+                  </button>
+                  <button 
+                    onclick="openBookingModal('executive')" 
+                    class="btn-gold py-2.5 px-3 text-xs uppercase tracking-widest font-semibold text-center"
+                  >
+                    Book Room
+                  </button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Additional Signature Pavilion Banner -->
+        <div class="mt-12 bg-white border border-kili-border p-6 sm:p-8 rounded-sm shadow-sm flex flex-col md:flex-row items-center justify-between gap-6 reveal">
+          <div class="flex items-center gap-5">
+            <div class="w-16 h-16 bg-kili-sand flex-shrink-0 flex items-center justify-center border border-kili-gold/30">
+              <i data-lucide="crown" class="w-8 h-8 text-kili-gold"></i>
+            </div>
+            <div>
+              <span class="text-[10px] uppercase tracking-[0.25em] text-kili-gold font-semibold">The Masterpiece</span>
+              <h4 class="font-serif text-xl sm:text-2xl text-kili-charcoal">The Kli's Signature Pavilion (115 m²)</h4>
+              <p class="text-xs sm:text-sm text-kili-subtle mt-0.5">Paviliun dua kamar tidur eksklusif dengan kolam renang privat 9 meter dan koleksi karya seni maestro.</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-3 w-full md:w-auto">
+            <button onclick="openRoomModal('signature')" class="btn-outline-gold py-2.5 px-6 text-xs uppercase tracking-widest font-semibold flex-1 md:flex-none">
+              Explore Pavilion
+            </button>
+            <button onclick="openBookingModal('signature')" class="btn-gold py-2.5 px-6 text-xs uppercase tracking-widest font-semibold flex-1 md:flex-none">
+              Inquire Rate
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         5. DINING & FACILITIES SECTION
+         ========================================================================= -->
+    <section id="dining" class="py-24 sm:py-32 bg-white relative">
+      <div class="max-w-7xl mx-auto px-6 sm:px-8">
+        
+        <!-- Dining Header -->
+        <div class="text-center max-w-3xl mx-auto mb-16 space-y-3 reveal">
+          <div class="inline-flex items-center gap-3 justify-center">
+            <span class="w-6 h-[1px] bg-kili-gold"></span>
+            <span class="sub-tag">Artisanal Gastronomy & Wellness</span>
+            <span class="w-6 h-[1px] bg-kili-gold"></span>
+          </div>
+          <h2 class="art-heading text-3xl sm:text-4xl md:text-5xl text-kili-charcoal">
+            Culinary Craftsmanship at Kala Bistro & Lounge
+          </h2>
+          <p class="text-kili-subtle text-base font-light">
+            Perjalanan kuliner berjiwa kontemporer yang mengangkat hasil panen rempah organik Bali, sajian kopi artisan pour-over, dan racikan koktail botani di bawah langit Seminyak.
+          </p>
+        </div>
+
+        <!-- Featured Restaurant Showcase Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center mb-20">
+          
+          <!-- Left: Aesthetic Dining Photos Collage -->
+          <div class="lg:col-span-7 grid grid-cols-2 gap-4 reveal">
+            <div class="space-y-4">
+              <div class="overflow-hidden rounded-sm shadow-md">
+                <img 
+                  src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=85" 
+                  alt="Kala Bistro Ambiance & Architecture" 
+                  class="w-full h-64 sm:h-72 object-cover hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div class="overflow-hidden rounded-sm shadow-md">
+                <img 
+                  src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=800&q=85" 
+                  alt="Artisan Craft Cocktail with Tropical Botanical Ingredients" 
+                  class="w-full h-44 sm:h-52 object-cover hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+            </div>
+
+            <div class="space-y-4 pt-6">
+              <div class="overflow-hidden rounded-sm shadow-md">
+                <img 
+                  src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=85" 
+                  alt="Contemporary Balinese Farm-to-Table Dish" 
+                  class="w-full h-48 sm:h-56 object-cover hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+              <div class="overflow-hidden rounded-sm shadow-md">
+                <img 
+                  src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=800&q=85" 
+                  alt="Handcrafted Ceramic Tableware & Artisan Coffee" 
+                  class="w-full h-60 sm:h-68 object-cover hover:scale-105 transition-transform duration-500"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Dining Story, Hours & Menu Trigger -->
+          <div class="lg:col-span-5 space-y-6 reveal reveal-delay-1">
+            <div class="flex items-center gap-2">
+              <span class="text-xs uppercase tracking-[0.25em] text-kili-gold font-semibold">Farm to Gallery Table</span>
+            </div>
+
+            <h3 class="art-heading text-2xl sm:text-3xl text-kili-charcoal">
+              A Symphony of Flavor, Ceramics, and Warm Conversations
+            </h3>
+
+            <p class="text-kili-subtle text-sm sm:text-base leading-relaxed font-light">
+              Dipimpin oleh Executive Chef kami yang memadukan resep warisan leluhur Bali dengan teknik kuliner modern. Setiap hidangan disajikan di atas piring keramik kerajinan seniman Tabanan yang dibuat khusus untuk Kli's Hotel.
+            </p>
+
+            <!-- Operating Hours Box -->
+            <div class="bg-kili-soft p-5 border border-kili-border rounded-sm space-y-3">
+              <h4 class="text-xs uppercase tracking-widest font-semibold text-kili-charcoal flex items-center gap-2">
+                <i data-lucide="clock" class="w-4 h-4 text-kili-gold"></i>
+                <span>Jam Operasional</span>
+              </h4>
+              <div class="space-y-2 text-xs text-kili-subtle">
+                <div class="flex justify-between border-b border-gray-200/60 pb-1.5">
+                  <span class="font-medium text-kili-charcoal">Artisan Breakfast</span>
+                  <span>07:00 – 11:00 WITA</span>
+                </div>
+                <div class="flex justify-between border-b border-gray-200/60 pb-1.5">
+                  <span class="font-medium text-kili-charcoal">All-Day Dining & Afternoon Tea</span>
+                  <span>11:30 – 17:30 WITA</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="font-medium text-kili-charcoal">Sora Sky Bar & Tapas</span>
+                  <span>17:00 – 23:00 WITA</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <button 
+                id="open-dining-modal-btn" 
+                class="btn-gold py-3 px-6 text-xs uppercase tracking-widest font-semibold flex items-center gap-2"
+              >
+                <i data-lucide="book-open" class="w-4 h-4"></i>
+                <span>View Full Menu</span>
+              </button>
+              <a 
+                href="https://wa.me/6281234567890?text=Halo%20Kala%20Bistro%20Kli's%20Hotel,%20saya%20ingin%20reservasi%20meja" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                class="btn-outline-gold py-3 px-5 text-xs uppercase tracking-widest font-semibold flex items-center gap-2"
+              >
+                <i data-lucide="utensils" class="w-4 h-4"></i>
+                <span>Reserve Table</span>
+              </a>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- 3 Facilities Grid: Pool, Art Sanctuary, Spa -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pt-10 border-t border-kili-border">
+          
+          <!-- Facility 1: Oasis Pool -->
+          <div class="space-y-4 reveal">
+            <div class="h-56 overflow-hidden rounded-sm shadow-sm relative group">
+              <img 
+                src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=800&q=85" 
+                alt="Oasis Infinity Pool Surrounded by Frangipani" 
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div class="absolute bottom-3 left-3 bg-white/90 backdrop-blur-sm px-2.5 py-1 text-[10px] uppercase tracking-wider font-medium">
+                07:00 – 20:00 WITA
+              </div>
+            </div>
+            <div>
+              <h4 class="font-serif text-lg text-kili-charcoal font-medium">Oasis Reflection Pool</h4>
+              <p class="text-xs text-kili-subtle mt-1 leading-relaxed font-light">
+                Kolam renang berlatar patung batu andesit minimalis, dikelilingi pohon kamboja tua dan daybed berjemur yang tenang.
+              </p>
+            </div>
+          </div>
+
+          <!-- Facility 2: The Art Atelier -->
+          <div class="space-y-4 reveal reveal-delay-1">
+            <div class="h-56 overflow-hidden rounded-sm shadow-sm relative group">
+              <img 
+                src="https://images.unsplash.com/photo-1541123437800-1bb1317badc2?auto=format&fit=crop&w=800&q=85" 
+                alt="The Gallery & Atelier Art Exhibition Space" 
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=800&q=85';"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div class="absolute bottom-3 left-3 bg-white/90 backdrop-blur-sm px-2.5 py-1 text-[10px] uppercase tracking-wider font-medium">
+                Open Daily
+              </div>
+            </div>
+            <div>
+              <h4 class="font-serif text-lg text-kili-charcoal font-medium">The Gallery & Atelier</h4>
+              <p class="text-xs text-kili-subtle mt-1 leading-relaxed font-light">
+                Ruang pamer seni rupa kontemporer bergilir setiap 3 bulan, dilengkapi kelas workshop melukis bersama seniman residensi.
+              </p>
+            </div>
+          </div>
+
+          <!-- Facility 3: Svarga Spa -->
+          <div class="space-y-4 reveal reveal-delay-2">
+            <div class="h-56 overflow-hidden rounded-sm shadow-sm relative group">
+              <img 
+                src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=800&q=85" 
+                alt="Svarga Holistic Wellness Spa" 
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div class="absolute bottom-3 left-3 bg-white/90 backdrop-blur-sm px-2.5 py-1 text-[10px] uppercase tracking-wider font-medium">
+                09:00 – 21:00 WITA
+              </div>
+            </div>
+            <div>
+              <h4 class="font-serif text-lg text-kili-charcoal font-medium">Svarga Holistic Spa</h4>
+              <p class="text-xs text-kili-subtle mt-1 leading-relaxed font-light">
+                Ritual penyembuhan tradisional Bali dengan racikan lulur bunga organik, rempah boreh hangat, dan minyak kelapa murni.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         6. LOCAL EXPERIENCE / NEARBY ATTRACTIONS SECTION
+         ========================================================================= -->
+    <section id="attractions" class="py-24 sm:py-32 bg-kili-soft relative">
+      <div class="max-w-7xl mx-auto px-6 sm:px-8">
+        
+        <!-- Section Header -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6 reveal">
+          <div class="space-y-3 max-w-2xl">
+            <div class="flex items-center gap-3">
+              <span class="sub-tag">The Neighborhood</span>
+              <span class="line-accent"></span>
+            </div>
+            <h2 class="art-heading text-3xl sm:text-4xl md:text-5xl text-kili-charcoal">
+              Immerse in Bali's Vibrant Creative Culture
+            </h2>
+            <p class="text-kili-subtle text-base font-light">
+              Terletak di lokasi prima Seminyak yang prestisius, hanya beberapa langkah dari pantai berpasir emas, galeri seni ternama, dan destinasi kuliner kelas dunia.
+            </p>
+          </div>
+
+          <!-- Category Filter Buttons -->
+          <div class="flex flex-wrap gap-2">
+            <button class="attraction-filter-btn px-4 py-2 text-xs font-semibold uppercase tracking-wider rounded-none bg-[#1A1A1A] text-white transition-all" data-filter="all">
+              Semua
+            </button>
+            <button class="attraction-filter-btn px-4 py-2 text-xs font-semibold uppercase tracking-wider rounded-none bg-[#F8F8F8] text-[#575757] hover:text-kili-gold transition-all border border-gray-200" data-filter="beach">
+              Pantai & Sunset
+            </button>
+            <button class="attraction-filter-btn px-4 py-2 text-xs font-semibold uppercase tracking-wider rounded-none bg-[#F8F8F8] text-[#575757] hover:text-kili-gold transition-all border border-gray-200" data-filter="art">
+              Seni & Budaya
+            </button>
+            <button class="attraction-filter-btn px-4 py-2 text-xs font-semibold uppercase tracking-wider rounded-none bg-[#F8F8F8] text-[#575757] hover:text-kili-gold transition-all border border-gray-200" data-filter="dining">
+              Kuliner & Lifestyle
+            </button>
+          </div>
+        </div>
+
+        <!-- Attraction Cards Grid (With Distances & Walking Times) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          
+          <!-- Attraction 1: Petitenget Beach -->
+          <div class="attraction-card bg-white p-6 border border-kili-border rounded-sm shadow-sm hover:shadow-md transition-shadow reveal" data-category="beach">
+            <div class="flex items-start justify-between mb-4">
+              <div class="w-10 h-10 bg-kili-sand flex items-center justify-center rounded">
+                <i data-lucide="sun" class="w-5 h-5 text-kili-gold"></i>
+              </div>
+              <span class="badge-gold text-[10px] font-semibold px-2.5 py-1 tracking-wider uppercase">
+                5 Menit Jalan Kaki (400 m)
+              </span>
+            </div>
+            <h3 class="font-serif text-lg text-kili-charcoal font-medium">Pantai Petitenget & Sunset Point</h3>
+            <p class="text-xs text-kili-subtle mt-2 leading-relaxed font-light">
+              Pesisir pantai pasir abu-abu keemasan yang tenang dengan panorama matahari terbenam paling memukau di Bali selatan.
+            </p>
+            <div class="mt-4 pt-3 border-t border-gray-100 flex items-center justify-between text-[11px] text-kili-muted">
+              <span>Jalan kaki santai</span>
+              <span class="text-kili-gold font-medium">Buka 24 Jam</span>
+            </div>
+          </div>
+
+          <!-- Attraction 2: Potato Head & Desa Kitsuné -->
+          <div class="attraction-card bg-white p-6 border border-kili-border rounded-sm shadow-sm hover:shadow-md transition-shadow reveal reveal-delay-1" data-category="dining">
+            <div class="flex items-start justify-between mb-4">
+              <div class="w-10 h-10 bg-kili-sand flex items-center justify-center rounded">
+                <i data-lucide="music" class="w-5 h-5 text-kili-gold"></i>
+              </div>
+              <span class="badge-gold text-[10px] font-semibold px-2.5 py-1 tracking-wider uppercase">
+                7 Menit Jalan Kaki (550 m)
+              </span>
+            </div>
+            <h3 class="font-serif text-lg text-kili-charcoal font-medium">Desa Potato Head & Arts Village</h3>
+            <p class="text-xs text-kili-subtle mt-2 leading-relaxed font-light">
+              Pusat kreativitas arsitektur ramah lingkungan, instalasi seni daur ulang monumental, dan beach club ikonis dunia.
+            </p>
+            <div class="mt-4 pt-3 border-t border-gray-100 flex items-center justify-between text-[11px] text-kili-muted">
+              <span>Akses pedestrian mudah</span>
+              <span class="text-kili-gold font-medium">Kuliner & Seni</span>
+            </div>
+          </div>
+
+          <!-- Attraction 3: Nyaman Art Gallery -->
+          <div class="attraction-card bg-white p-6 border border-kili-border rounded-sm shadow-sm hover:shadow-md transition-shadow reveal reveal-delay-2" data-category="art">
+            <div class="flex items-start justify-between mb-4">
+              <div class="w-10 h-10 bg-kili-sand flex items-center justify-center rounded">
+                <i data-lucide="palette" class="w-5 h-5 text-kili-gold"></i>
+              </div>
+              <span class="badge-gold text-[10px] font-semibold px-2.5 py-1 tracking-wider uppercase">
+                6 Menit Berkendara (2.1 km)
+              </span>
+            </div>
+            <h3 class="font-serif text-lg text-kili-charcoal font-medium">Nyaman Contemporary Art Gallery</h3>
+            <p class="text-xs text-kili-subtle mt-2 leading-relaxed font-light">
+              Galeri seni rupa internasional terkemuka yang menampilkan lukisan, fotografi, dan patung dari seniman kontemporer Indonesia & mancanegara.
+            </p>
+            <div class="mt-4 pt-3 border-t border-gray-100 flex items-center justify-between text-[11px] text-kili-muted">
+              <span>Tersedia Shuttle Hotel</span>
+              <span class="text-kili-gold font-medium">Pameran Reguler</span>
+            </div>
+          </div>
+
+          <!-- Attraction 4: Seminyak Square & Boutiques -->
+          <div class="attraction-card bg-white p-6 border border-kili-border rounded-sm shadow-sm hover:shadow-md transition-shadow reveal" data-category="dining">
+            <div class="flex items-start justify-between mb-4">
+              <div class="w-10 h-10 bg-kili-sand flex items-center justify-center rounded">
+                <i data-lucide="shopping-bag" class="w-5 h-5 text-kili-gold"></i>
+              </div>
+              <span class="badge-gold text-[10px] font-semibold px-2.5 py-1 tracking-wider uppercase">
+                8 Menit Jalan Kaki (650 m)
+              </span>
+            </div>
+            <h3 class="font-serif text-lg text-kili-charcoal font-medium">Seminyak Village & Fashion Market</h3>
+            <p class="text-xs text-kili-subtle mt-2 leading-relaxed font-light">
+              Kawasan butik pakaian desainer independen, perhiasan perak Bali kontemporer, dan kafe artisan yang trendi.
+            </p>
+            <div class="mt-4 pt-3 border-t border-gray-100 flex items-center justify-between text-[11px] text-kili-muted">
+              <span>Pusat perbelanjaan</span>
+              <span class="text-kili-gold font-medium">10:00 – 22:00</span>
+            </div>
+          </div>
+
+          <!-- Attraction 5: Tanah Lot Temple -->
+          <div class="attraction-card bg-white p-6 border border-kili-border rounded-sm shadow-sm hover:shadow-md transition-shadow reveal reveal-delay-1" data-category="art">
+            <div class="flex items-start justify-between mb-4">
+              <div class="w-10 h-10 bg-kili-sand flex items-center justify-center rounded">
+                <i data-lucide="compass" class="w-5 h-5 text-kili-gold"></i>
+              </div>
+              <span class="badge-gold text-[10px] font-semibold px-2.5 py-1 tracking-wider uppercase">
+                35 Menit Berkendara (18 km)
+              </span>
+            </div>
+            <h3 class="font-serif text-lg text-kili-charcoal font-medium">Pura Luhur Tanah Lot</h3>
+            <p class="text-xs text-kili-subtle mt-2 leading-relaxed font-light">
+              Kuil suci laut Hindu Bali abad ke-16 yang berdiri megah di atas batu karang Samudra Hindia dengan latar mentari terbenam mistis.
+            </p>
+            <div class="mt-4 pt-3 border-t border-gray-100 flex items-center justify-between text-[11px] text-kili-muted">
+              <span>Day Tour Service</span>
+              <span class="text-kili-gold font-medium">Warisan Budaya</span>
+            </div>
+          </div>
+
+          <!-- Attraction 6: Ngurah Rai Int. Airport -->
+          <div class="attraction-card bg-white p-6 border border-kili-border rounded-sm shadow-sm hover:shadow-md transition-shadow reveal reveal-delay-2" data-category="beach">
+            <div class="flex items-start justify-between mb-4">
+              <div class="w-10 h-10 bg-kili-sand flex items-center justify-center rounded">
+                <i data-lucide="plane" class="w-5 h-5 text-kili-gold"></i>
+              </div>
+              <span class="badge-gold text-[10px] font-semibold px-2.5 py-1 tracking-wider uppercase">
+                25 Menit Berkendara (11 km)
+              </span>
+            </div>
+            <h3 class="font-serif text-lg text-kili-charcoal font-medium">Bandara I Gusti Ngurah Rai (DPS)</h3>
+            <p class="text-xs text-kili-subtle mt-2 leading-relaxed font-light">
+              Akses cepat tanpa repot dengan layanan penjemputan mobil mewah pribadi ber-AC lengkap dengan kurir bagasi hotel.
+            </p>
+            <div class="mt-4 pt-3 border-t border-gray-100 flex items-center justify-between text-[11px] text-kili-muted">
+              <span>Gratis untuk Suite</span>
+              <span class="text-kili-gold font-medium">VIP Pickup</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         7. GUEST REVIEWS & MASONRY GALLERY GRID
+         ========================================================================= -->
+    <section id="reviews" class="py-24 sm:py-32 bg-white relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-6 sm:px-8">
+        
+        <!-- Part A: Guest Reviews Slider -->
+        <div class="max-w-4xl mx-auto text-center mb-28 reveal">
+          <div class="inline-flex items-center gap-3 justify-center mb-4">
+            <span class="w-6 h-[1px] bg-kili-gold"></span>
+            <span class="sub-tag">Guest Impressions</span>
+            <span class="w-6 h-[1px] bg-kili-gold"></span>
+          </div>
+
+          <div class="relative min-h-[250px] flex items-center justify-center">
+            <div class="quote-mark absolute -top-8 left-1/2 -translate-x-1/2 pointer-events-none select-none">“</div>
+            
+            <!-- Slide 1 -->
+            <div class="review-slide transition-opacity duration-700 ease-in-out">
+              <p class="font-display italic text-2xl sm:text-3xl md:text-4xl text-kili-charcoal font-light leading-snug mb-6 max-w-3xl mx-auto">
+                "Menginap di Kli's Hotel serasa tidur di dalam galeri seni privat bertaraf internasional. Suasana tenangnya di tengah Seminyak adalah kemewahan sejati yang sulit ditemukan di tempat lain."
+              </p>
+              <div class="flex flex-col items-center">
+                <div class="flex items-center gap-1 text-kili-gold mb-2">
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                </div>
+                <h4 class="font-serif text-base text-kili-charcoal font-medium">Andra Matin & Sarah</h4>
+                <p class="text-xs text-kili-muted uppercase tracking-widest mt-0.5">Architect & Design Curator, Jakarta</p>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="review-slide opacity-0 pointer-events-none hidden transition-opacity duration-700 ease-in-out">
+              <p class="font-display italic text-2xl sm:text-3xl md:text-4xl text-kili-charcoal font-light leading-snug mb-6 max-w-3xl mx-auto">
+                "The attention to artistic details, the handcrafted terrazzo bathtub, and the morning pour-over coffee made our Bali anniversary getaway genuinely unforgettable. A masterclass in boutique hospitality."
+              </p>
+              <div class="flex flex-col items-center">
+                <div class="flex items-center gap-1 text-kili-gold mb-2">
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                </div>
+                <h4 class="font-serif text-base text-kili-charcoal font-medium">Elena & Marcus Vance</h4>
+                <p class="text-xs text-kili-muted uppercase tracking-widest mt-0.5">Contemporary Art Collectors, Geneva</p>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="review-slide opacity-0 pointer-events-none hidden transition-opacity duration-700 ease-in-out">
+              <p class="font-display italic text-2xl sm:text-3xl md:text-4xl text-kili-charcoal font-light leading-snug mb-6 max-w-3xl mx-auto">
+                "Persis seperti keanggunan gaya Arte Malioboro namun dengan sentuhan magis tropis Seminyak. Keramahan tim concierge dan keindahan kamar Deluxe membuat kami pasti kembali lagi."
+              </p>
+              <div class="flex flex-col items-center">
+                <div class="flex items-center gap-1 text-kili-gold mb-2">
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                  <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                </div>
+                <h4 class="font-serif text-base text-kili-charcoal font-medium">Dian & Rama Danuputra</h4>
+                <p class="text-xs text-kili-muted uppercase tracking-widest mt-0.5">Creative Directors, Bandung</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Carousel Controls -->
+          <div class="flex items-center justify-center gap-6 mt-8">
+            <button id="prev-review-btn" class="p-2 rounded-full border border-gray-200 text-kili-subtle hover:text-kili-gold hover:border-kili-gold transition-colors" aria-label="Previous Review">
+              <i data-lucide="chevron-left" class="w-5 h-5"></i>
+            </button>
+            <div class="flex items-center gap-2">
+              <button class="review-dot h-2 w-8 bg-[#C5A059] rounded-full transition-all" aria-label="Go to slide 1"></button>
+              <button class="review-dot h-2 w-2 bg-gray-300 rounded-full transition-all" aria-label="Go to slide 2"></button>
+              <button class="review-dot h-2 w-2 bg-gray-300 rounded-full transition-all" aria-label="Go to slide 3"></button>
+            </div>
+            <button id="next-review-btn" class="p-2 rounded-full border border-gray-200 text-kili-subtle hover:text-kili-gold hover:border-kili-gold transition-colors" aria-label="Next Review">
+              <i data-lucide="chevron-right" class="w-5 h-5"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Part B: Masonry Gallery Grid -->
+        <div id="gallery" class="pt-10 border-t border-kili-border">
+          <div class="text-center max-w-2xl mx-auto mb-14 space-y-3 reveal">
+            <span class="sub-tag">The Visual Journey</span>
+            <h2 class="art-heading text-3xl sm:text-4xl text-kili-charcoal">
+              Artistic Moments & Architecture Details
+            </h2>
+            <p class="text-xs sm:text-sm text-kili-subtle font-light">
+              Klik pada setiap foto untuk memperbesar dan melihat kurasi detail karya seni serta sudut arsitektur Kli's Hotel.
+            </p>
+          </div>
+
+          <!-- Masonry Grid -->
+          <div class="masonry-grid reveal">
+            
+            <!-- Item 1 -->
+            <div class="masonry-item cursor-pointer" data-title="Patung Batu Andesit Minimalis" data-caption="Karya perupa Wayan Suarjana di kolam cermin Kli's">
+              <img src="https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?auto=format&fit=crop&w=900&q=85" alt="Sculpture detail" />
+              <div class="masonry-overlay absolute inset-0 p-6 flex flex-col justify-end text-white">
+                <span class="text-[10px] uppercase tracking-widest text-kili-gold font-semibold">Art Installation</span>
+                <h4 class="font-serif text-lg">Patung Batu Andesit Minimalis</h4>
+                <p class="text-xs text-gray-300 mt-1">Courtyard Sculpture Garden</p>
+              </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="masonry-item cursor-pointer" data-title="Vila Paviliun & Plunge Pool" data-caption="Pencahayaan sore hari di Executive Suite">
+              <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=900&q=85" alt="Plunge Pool Terrace" />
+              <div class="masonry-overlay absolute inset-0 p-6 flex flex-col justify-end text-white">
+                <span class="text-[10px] uppercase tracking-widest text-kili-gold font-semibold">Architecture</span>
+                <h4 class="font-serif text-lg">Vila Paviliun & Plunge Pool</h4>
+                <p class="text-xs text-gray-300 mt-1">Executive Sanctuary Suite</p>
+              </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="masonry-item cursor-pointer" data-title="Bak Mandi Teraso Sanur Handcrafted" data-caption="Dibuat manual dengan campuran serpihan marmer dan kerang">
+              <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=900&q=85" alt="Terrazzo bath" />
+              <div class="masonry-overlay absolute inset-0 p-6 flex flex-col justify-end text-white">
+                <span class="text-[10px] uppercase tracking-widest text-kili-gold font-semibold">Bespoke Interior</span>
+                <h4 class="font-serif text-lg">Bak Mandi Teraso Artisan</h4>
+                <p class="text-xs text-gray-300 mt-1">Deluxe Suite Bathroom</p>
+              </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="masonry-item cursor-pointer" data-title="Taman Tropis & Frangipani Kuno" data-caption="Lanskap hijau alami penyaring udara dan ketenangan">
+              <img src="https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=900&q=85" alt="Tropical courtyard" />
+              <div class="masonry-overlay absolute inset-0 p-6 flex flex-col justify-end text-white">
+                <span class="text-[10px] uppercase tracking-widest text-kili-gold font-semibold">Landscape</span>
+                <h4 class="font-serif text-lg">Taman Tropis Kamboja Tua</h4>
+                <p class="text-xs text-gray-300 mt-1">Inner Sanctuary Courtyard</p>
+              </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="masonry-item cursor-pointer" data-title="Koleksi Keramik & Artisan Pour-Over" data-caption="Setiap cangkir kopi dibuat dengan tembikar lokal Tabanan">
+              <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=900&q=85" alt="Handcrafted Ceramics" />
+              <div class="masonry-overlay absolute inset-0 p-6 flex flex-col justify-end text-white">
+                <span class="text-[10px] uppercase tracking-widest text-kili-gold font-semibold">Gastronomy</span>
+                <h4 class="font-serif text-lg">Keramik Buatan Tangan Tabanan</h4>
+                <p class="text-xs text-gray-300 mt-1">Kala Artisan Bistro</p>
+              </div>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="masonry-item cursor-pointer" data-title="Lobi Utama & Pencahayaan Alami" data-caption="Plafon tinggi kayu ulin dengan ventilasi silang alami">
+              <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=900&q=85" alt="Lobby Architecture" />
+              <div class="masonry-overlay absolute inset-0 p-6 flex flex-col justify-end text-white">
+                <span class="text-[10px] uppercase tracking-widest text-kili-gold font-semibold">Space</span>
+                <h4 class="font-serif text-lg">Lobi Utama & Skylight Tropis</h4>
+                <p class="text-xs text-gray-300 mt-1">Living Gallery Entrance</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         8. SPECIAL OFFERS / CURATED PACKAGES SECTION
+         ========================================================================= -->
+    <section class="py-20 bg-kili-charcoal text-white relative">
+      <div class="max-w-7xl mx-auto px-6 sm:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
+          
+          <div class="lg:col-span-1 space-y-4 reveal">
+            <span class="sub-tag !text-[#E5C378]">Exclusive Privileges</span>
+            <h2 class="art-heading text-3xl sm:text-4xl text-white">
+              Curated Seasonal Experiences
+            </h2>
+            <p class="text-xs sm:text-sm text-gray-300 leading-relaxed font-light">
+              Manfaatkan penawaran eksklusif khusus pemesanan langsung melalui situs resmi Kli's Hotel Bali.
+            </p>
+          </div>
+
+          <div class="lg:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-6">
+            
+            <!-- Offer 1 -->
+            <div class="p-6 bg-white/5 border border-white/10 rounded-sm hover:border-kili-gold transition-colors reveal reveal-delay-1">
+              <span class="text-[10px] uppercase tracking-widest text-kili-gold font-semibold">Promotion Code: KLISART15</span>
+              <h3 class="font-serif text-xl text-white mt-2 mb-3">The Art Connoisseur Escape</h3>
+              <ul class="text-xs text-gray-300 space-y-2 mb-6 font-light">
+                <li class="flex items-center gap-2">
+                  <i data-lucide="check" class="w-3.5 h-3.5 text-kili-gold"></i>
+                  <span>Diskon 15% untuk menginap min. 3 malam</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <i data-lucide="check" class="w-3.5 h-3.5 text-kili-gold"></i>
+                  <span>Gratis 1x Tur Seni Privat & Workshop Melukis</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <i data-lucide="check" class="w-3.5 h-3.5 text-kili-gold"></i>
+                  <span>Sarapan ala carte setiap pagi di Kala Bistro</span>
+                </li>
+              </ul>
+              <button onclick="document.getElementById('booking-promo').value = 'KLISART15'; openBookingModal('deluxe');" class="btn-gold w-full py-2.5 text-xs uppercase tracking-widest font-semibold text-center">
+                Claim Offer
+              </button>
+            </div>
+
+            <!-- Offer 2 -->
+            <div class="p-6 bg-white/5 border border-white/10 rounded-sm hover:border-kili-gold transition-colors reveal reveal-delay-2">
+              <span class="text-[10px] uppercase tracking-widest text-kili-gold font-semibold">Romantic Sanctuary</span>
+              <h3 class="font-serif text-xl text-white mt-2 mb-3">The Honeymoon Serenade</h3>
+              <ul class="text-xs text-gray-300 space-y-2 mb-6 font-light">
+                <li class="flex items-center gap-2">
+                  <i data-lucide="check" class="w-3.5 h-3.5 text-kili-gold"></i>
+                  <span>Gratis Upgrade ke Deluxe Suite (subject to avail)</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <i data-lucide="check" class="w-3.5 h-3.5 text-kili-gold"></i>
+                  <span>Mandi Bunga Teraso & Sebotol Sparkling Wine</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <i data-lucide="check" class="w-3.5 h-3.5 text-kili-gold"></i>
+                  <span>60 Menit Traditional Balinese Massage untuk 2 orang</span>
+                </li>
+              </ul>
+              <button onclick="document.getElementById('booking-promo').value = 'ARTEBALI'; openBookingModal('executive');" class="btn-gold w-full py-2.5 text-xs uppercase tracking-widest font-semibold text-center">
+                Book Honeymoon
+              </button>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================================
+       9. MINIMALIST FOOTER & INTERACTIVE LOCATION MAP
+       ========================================================================= -->
+  <footer id="location" class="bg-kili-charcoal text-white pt-20 pb-12 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-6 sm:px-8">
+      
+      <!-- Top Grid: About, Navigation, Contact, Newsletter -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 pb-16 border-b border-white/10">
+        
+        <!-- Col 1: Brand & Philosophy (4 cols) -->
+        <div class="lg:col-span-4 space-y-5">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 border border-kili-gold flex items-center justify-center font-serif text-xl text-kili-gold">
+              K
+            </div>
+            <div class="flex flex-col">
+              <span class="font-serif tracking-[0.28em] text-xl font-medium text-white uppercase">KLI'S</span>
+              <span class="text-[9px] tracking-[0.35em] text-kili-gold uppercase">HOTEL • BALI</span>
+            </div>
+          </div>
+          <p class="text-xs text-gray-400 leading-relaxed font-light pr-4">
+            Hotel butik modern bernuansa seni di Seminyak, Bali. Terinspirasi dari estetika seni rupa dan keramahan khas Indonesia, menghadirkan oase beristirahat yang puitis dan bermakna.
+          </p>
+          <div class="flex items-center gap-3 pt-2">
+            <a href="#" class="w-9 h-9 rounded-full border border-white/20 flex items-center justify-center text-gray-300 hover:text-kili-gold hover:border-kili-gold transition-colors" aria-label="Instagram">
+              <i data-lucide="instagram" class="w-4 h-4"></i>
+            </a>
+            <a href="#" class="w-9 h-9 rounded-full border border-white/20 flex items-center justify-center text-gray-300 hover:text-kili-gold hover:border-kili-gold transition-colors" aria-label="Facebook">
+              <i data-lucide="facebook" class="w-4 h-4"></i>
+            </a>
+            <a href="#" class="w-9 h-9 rounded-full border border-white/20 flex items-center justify-center text-gray-300 hover:text-kili-gold hover:border-kili-gold transition-colors" aria-label="TripAdvisor">
+              <i data-lucide="award" class="w-4 h-4"></i>
+            </a>
+            <a href="#" class="w-9 h-9 rounded-full border border-white/20 flex items-center justify-center text-gray-300 hover:text-kili-gold hover:border-kili-gold transition-colors" aria-label="Mail">
+              <i data-lucide="mail" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Col 2: Quick Links (2 cols) -->
+        <div class="lg:col-span-2 space-y-4">
+          <h4 class="text-xs uppercase tracking-[0.25em] font-semibold text-kili-gold">Eksplorasi</h4>
+          <ul class="space-y-2.5 text-xs text-gray-400 font-light">
+            <li><a href="#about" class="hover:text-white transition-colors">Art Concept</a></li>
+            <li><a href="#rooms" class="hover:text-white transition-colors">Rooms & Suites</a></li>
+            <li><a href="#dining" class="hover:text-white transition-colors">Kala Bistro & Bar</a></li>
+            <li><a href="#attractions" class="hover:text-white transition-colors">Local Experience</a></li>
+            <li><a href="#gallery" class="hover:text-white transition-colors">Art Gallery</a></li>
+            <li><a href="#reviews" class="hover:text-white transition-colors">Guest Reviews</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Address & Contact (3 cols) -->
+        <div class="lg:col-span-3 space-y-4">
+          <h4 class="text-xs uppercase tracking-[0.25em] font-semibold text-kili-gold">Kontak & Lokasi</h4>
+          <div class="space-y-3 text-xs text-gray-400 font-light">
+            <p class="flex items-start gap-2.5">
+              <i data-lucide="map-pin" class="w-4 h-4 text-kili-gold flex-shrink-0 mt-0.5"></i>
+              <span>Jl. Kayu Jati No. 88, Seminyak, Kerobokan Kelod, Kuta Utara, Badung, Bali 80361, Indonesia</span>
+            </p>
+            <p class="flex items-center gap-2.5">
+              <i data-lucide="phone" class="w-4 h-4 text-kili-gold flex-shrink-0"></i>
+              <span>+62 361 987-654</span>
+            </p>
+            <p class="flex items-center gap-2.5">
+              <i data-lucide="message-circle" class="w-4 h-4 text-kili-gold flex-shrink-0"></i>
+              <a href="https://wa.me/6281234567890" target="_blank" class="hover:text-kili-gold transition-colors">+62 812-3456-7890 (WhatsApp)</a>
+            </p>
+            <p class="flex items-center gap-2.5">
+              <i data-lucide="mail" class="w-4 h-4 text-kili-gold flex-shrink-0"></i>
+              <a href="mailto:reservations@klishotelbali.com" class="hover:text-kili-gold transition-colors">reservations@klishotelbali.com</a>
+            </p>
+          </div>
+        </div>
+
+        <!-- Col 4: Newsletter "The Artful Dispatch" (3 cols) -->
+        <div class="lg:col-span-3 space-y-4">
+          <h4 class="text-xs uppercase tracking-[0.25em] font-semibold text-kili-gold">The Artful Dispatch</h4>
+          <p class="text-xs text-gray-400 font-light leading-relaxed">
+            Daftarkan email Anda untuk menerima kurasi pameran seni terbaru, promosi musiman privat, dan voucher sambutan 15%.
+          </p>
+          <form id="newsletter-form" class="space-y-2">
+            <div class="relative">
+              <input 
+                type="email" 
+                placeholder="Alamat email Anda..." 
+                required 
+                class="w-full bg-white/5 border border-white/20 rounded-none px-3.5 py-2.5 text-xs text-white placeholder:text-gray-500 focus:outline-none focus:border-kili-gold"
+              />
+            </div>
+            <button type="submit" class="btn-gold w-full py-2.5 text-xs uppercase tracking-widest font-semibold">
+              Subscribe
+            </button>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- Interactive Map Preview Section -->
+      <div class="py-12 border-b border-white/10">
+        <div class="flex flex-col md:flex-row items-center justify-between mb-6 gap-4">
+          <div>
+            <h4 class="font-serif text-lg text-white">Interactive Location Map</h4>
+            <p class="text-xs text-gray-400 mt-0.5">Strategis di Seminyak, 400m dari Pantai Petitenget</p>
+          </div>
+          <a 
+            href="https://maps.google.com/?q=Seminyak+Bali" 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="text-xs text-kili-gold hover:underline flex items-center gap-1.5"
+          >
+            <span>Open in Google Maps</span>
+            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+        
+        <!-- Clean Modern Map Embed / Visual Preview Frame -->
+        <div class="w-full h-64 sm:h-80 rounded-sm overflow-hidden border border-white/10 relative shadow-inner">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15777.016335340156!2d115.14815147494503!3d-8.68537554900762!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd247a3e78e47f7%3A0xb3e1642277d332aa!2sSeminyak%2C%20Kuta%2C%20Badung%20Regency%2C%20Bali!5e0!3m2!1sen!2sid!4v1700000000000!5m2!1sen!2sid" 
+            width="100%" 
+            height="100%" 
+            style="border:0; filter: contrast(1.05) opacity(0.85);" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Kli's Hotel Bali Location Map"
+          ></iframe>
+        </div>
+      </div>
+
+      <!-- Bottom Bar: Copyright & Accreditation -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-500 gap-4">
+        <p>© 2026 Kli's Hotel Bali. All Rights Reserved. Art & Architectural Design inspired by Arte Hotel aesthetic.</p>
+        <div class="flex items-center space-x-6">
+          <a href="#" class="hover:text-gray-300 transition-colors">Privacy Policy</a>
+          <a href="#" class="hover:text-gray-300 transition-colors">Terms of Service</a>
+          <a href="#" class="hover:text-gray-300 transition-colors">Accessibility</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       MODALS & FLOATING CONTROLS
+       ========================================================================= -->
+
+  <!-- A. Room Details Modal -->
+  <div id="room-detail-modal" class="hidden fixed inset-0 z-50 overflow-y-auto modal-backdrop flex items-center justify-center p-4 sm:p-6">
+    <div class="bg-white max-w-4xl w-full rounded-sm shadow-2xl overflow-hidden border border-kili-border relative animate-[fadeIn_0.3s_ease]">
+      
+      <!-- Close Button -->
+      <button id="close-room-modal" class="absolute top-4 right-4 z-20 w-8 h-8 rounded-full bg-black/60 text-white flex items-center justify-center hover:bg-black transition-colors" aria-label="Close modal">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+
+      <div class="grid grid-cols-1 md:grid-cols-12 max-h-[90vh] overflow-y-auto">
+        <!-- Gallery in Modal (5 cols) -->
+        <div class="md:col-span-5 bg-kili-charcoal p-4 flex flex-col justify-between">
+          <div class="h-64 sm:h-72 overflow-hidden rounded-sm relative">
+            <img id="modal-room-main-image" src="" alt="Room detail" class="w-full h-full object-cover transition-all duration-300" />
+          </div>
+          <!-- Thumbnails switcher -->
+          <div id="modal-room-thumbnails" class="flex items-center gap-2 mt-3 overflow-x-auto pb-1"></div>
+        </div>
+
+        <!-- Room Specs & Description (7 cols) -->
+        <div class="md:col-span-7 p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <span id="modal-room-subtitle" class="sub-tag"></span>
+            <h3 id="modal-room-title" class="font-serif text-2xl sm:text-3xl text-kili-charcoal mt-1 mb-3"></h3>
+            
+            <!-- Quick Specs Row -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 p-3 bg-kili-soft rounded text-xs mb-4">
+              <div>
+                <p class="text-kili-muted">Ukuran</p>
+                <p id="modal-room-size" class="font-semibold text-kili-charcoal"></p>
+              </div>
+              <div>
+                <p class="text-kili-muted">Kapasitas</p>
+                <p id="modal-room-capacity" class="font-semibold text-kili-charcoal"></p>
+              </div>
+              <div>
+                <p class="text-kili-muted">Tempat Tidur</p>
+                <p id="modal-room-bed" class="font-semibold text-kili-charcoal truncate"></p>
+              </div>
+              <div>
+                <p class="text-kili-muted">Pemandangan</p>
+                <p id="modal-room-view" class="font-semibold text-kili-charcoal truncate"></p>
+              </div>
+            </div>
+
+            <p id="modal-room-description" class="text-xs sm:text-sm text-kili-subtle leading-relaxed mb-6 font-light"></p>
+
+            <h4 class="text-xs uppercase tracking-widest font-semibold text-kili-charcoal mb-3">Fasilitas Utama</h4>
+            <ul id="modal-room-features" class="grid grid-cols-1 sm:grid-cols-2 gap-2 mb-6"></ul>
+          </div>
+
+          <div class="pt-4 border-t border-kili-border flex items-center justify-between">
+            <div>
+              <p class="text-[11px] text-kili-muted uppercase tracking-wider">Harga per malam</p>
+              <p id="modal-room-price" class="font-serif text-2xl font-bold text-kili-charcoal"></p>
+            </div>
+            <button id="modal-book-now-btn" class="btn-gold py-3 px-6 text-xs uppercase tracking-widest font-semibold">
+              Pesan Kamar Ini
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- B. Booking Availability Summary Modal -->
+  <div id="booking-summary-modal" class="hidden fixed inset-0 z-50 overflow-y-auto modal-backdrop flex items-center justify-center p-4 sm:p-6">
+    <div class="bg-white max-w-lg w-full rounded-sm shadow-2xl overflow-hidden border border-kili-border p-6 sm:p-8 relative animate-[fadeIn_0.3s_ease]">
+      
+      <button id="close-booking-modal" class="absolute top-4 right-4 text-gray-400 hover:text-kili-charcoal" aria-label="Close modal">
+        <i data-lucide="x" class="w-6 h-6"></i>
+      </button>
+
+      <div class="text-center pb-6 border-b border-kili-border">
+        <span class="sub-tag">Reservation Overview</span>
+        <h3 class="font-serif text-2xl text-kili-charcoal mt-1">Konfirmasi & Cek Ketersediaan</h3>
+      </div>
+
+      <div class="py-5 space-y-3.5 text-xs">
+        <div class="flex justify-between py-1 border-b border-gray-100">
+          <span class="text-kili-subtle">Tipe Kamar:</span>
+          <span id="summary-room-name" class="font-semibold text-kili-charcoal"></span>
+        </div>
+        <div class="flex justify-between py-1 border-b border-gray-100">
+          <span class="text-kili-subtle">Periode Menginap:</span>
+          <span id="summary-dates" class="font-semibold text-kili-charcoal"></span>
+        </div>
+        <div class="flex justify-between py-1 border-b border-gray-100">
+          <span class="text-kili-subtle">Rombongan Tamu:</span>
+          <span id="summary-guests" class="font-semibold text-kili-charcoal"></span>
+        </div>
+        <div class="flex justify-between py-1 border-b border-gray-100">
+          <span class="text-kili-subtle">Tarif Kamar:</span>
+          <span id="summary-nightly-rate" class="font-semibold text-kili-charcoal"></span>
+        </div>
+        <div class="flex justify-between py-1 border-b border-gray-100">
+          <span class="text-kili-subtle">Subtotal:</span>
+          <span id="summary-subtotal" class="font-semibold text-kili-charcoal"></span>
+        </div>
+
+        <div id="summary-discount-row" class="hidden flex justify-between py-1 border-b border-gray-100 text-emerald-700">
+          <span id="summary-discount-label">Diskon Promo:</span>
+          <span id="summary-discount-val" class="font-semibold"></span>
+        </div>
+
+        <div class="flex justify-between py-1 border-b border-gray-100 text-gray-500">
+          <span>Pajak Pemerintah & Layanan (21%):</span>
+          <span id="summary-tax" class="font-semibold"></span>
+        </div>
+
+        <div class="flex justify-between pt-3 text-sm">
+          <span class="font-semibold text-kili-charcoal">Estimasi Total:</span>
+          <span id="summary-total" class="font-serif text-2xl font-bold text-kili-charcoal"></span>
+        </div>
+      </div>
+
+      <div class="space-y-3 pt-3">
+        <a 
+          id="booking-whatsapp-confirm" 
+          href="#" 
+          target="_blank" 
+          rel="noopener noreferrer" 
+          class="btn-gold w-full py-3.5 px-4 text-xs uppercase tracking-widest font-semibold flex items-center justify-center gap-2"
+        >
+          <i data-lucide="message-circle" class="w-4 h-4"></i>
+          <span>Konfirmasi via WhatsApp Concierge</span>
+        </a>
+        <p class="text-[11px] text-center text-kili-muted">
+          Reservasi langsung mendapatkan jaminan harga terendah, check-out fleksibel, dan complimentary afternoon tea.
+        </p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- C. Dining Menu Modal -->
+  <div id="dining-menu-modal" class="hidden fixed inset-0 z-50 overflow-y-auto modal-backdrop flex items-center justify-center p-4 sm:p-6">
+    <div class="bg-white max-w-2xl w-full rounded-sm shadow-2xl overflow-hidden border border-kili-border p-6 sm:p-8 relative animate-[fadeIn_0.3s_ease]">
+      
+      <button id="close-dining-modal" class="absolute top-4 right-4 text-gray-400 hover:text-kili-charcoal" aria-label="Close modal">
+        <i data-lucide="x" class="w-6 h-6"></i>
+      </button>
+
+      <div class="text-center pb-6 border-b border-kili-border">
+        <span class="sub-tag">Kala Artisan Bistro & Lounge</span>
+        <h3 class="font-serif text-2xl text-kili-charcoal mt-1">Curated Culinary Highlights</h3>
+      </div>
+
+      <div class="py-6 space-y-6 max-h-[65vh] overflow-y-auto pr-2">
+        
+        <!-- Category 1 -->
+        <div>
+          <h4 class="text-xs uppercase tracking-[0.2em] font-bold text-kili-gold pb-2 border-b border-kili-border mb-3">
+            Morning Atelier Breakfast (07:00 – 11:00)
+          </h4>
+          <div class="space-y-3 text-xs">
+            <div class="flex justify-between items-start">
+              <div>
+                <p class="font-semibold text-kili-charcoal">Smoked Salmon & Poached Duck Egg on Sourdough</p>
+                <p class="text-kili-muted">Avocado mash, hollandaise daun kelor, microgreens organik</p>
+              </div>
+              <span class="font-serif text-sm font-semibold">IDR 125K</span>
+            </div>
+            <div class="flex justify-between items-start">
+              <div>
+                <p class="font-semibold text-kili-charcoal">Balinese Black Rice Pudding Bowl</p>
+                <p class="text-kili-muted">Santan kelapa bakar, irisan mangga harum manis, kelapa panggang</p>
+              </div>
+              <span class="font-serif text-sm font-semibold">IDR 85K</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category 2 -->
+        <div>
+          <h4 class="text-xs uppercase tracking-[0.2em] font-bold text-kili-gold pb-2 border-b border-kili-border mb-3">
+            All-Day Contemporary Balinese (11:30 – 22:00)
+          </h4>
+          <div class="space-y-3 text-xs">
+            <div class="flex justify-between items-start">
+              <div>
+                <p class="font-semibold text-kili-charcoal">Slow-Braised Bebek Betutu in Banana Leaf</p>
+                <p class="text-kili-muted">Dimasak 12 jam dengan rempah wangen, lawar kacang panjang, sambal matah</p>
+              </div>
+              <span class="font-serif text-sm font-semibold">IDR 195K</span>
+            </div>
+            <div class="flex justify-between items-start">
+              <div>
+                <p class="font-semibold text-kili-charcoal">Jimbaran Spiced Barramundi Fillet</p>
+                <p class="text-kili-muted">Panggang arang batok kelapa, pure ubi madu, glaze asam jawa</p>
+              </div>
+              <span class="font-serif text-sm font-semibold">IDR 185K</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category 3 -->
+        <div>
+          <h4 class="text-xs uppercase tracking-[0.2em] font-bold text-kili-gold pb-2 border-b border-kili-border mb-3">
+            Signature Cocktails & Natural Wines
+          </h4>
+          <div class="space-y-3 text-xs">
+            <div class="flex justify-between items-start">
+              <div>
+                <p class="font-semibold text-kili-charcoal">The Kli's Botanical Negroni</p>
+                <p class="text-kili-muted">Campari infused bunga kecombrang, artisan gin, sweet vermouth</p>
+              </div>
+              <span class="font-serif text-sm font-semibold">IDR 145K</span>
+            </div>
+            <div class="flex justify-between items-start">
+              <div>
+                <p class="font-semibold text-kili-charcoal">Seminyak Sunset Spritz</p>
+                <p class="text-kili-muted">Aperol, sirup leci buatan sendiri, prosecco, soda bunga telang</p>
+              </div>
+              <span class="font-serif text-sm font-semibold">IDR 135K</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="pt-4 border-t border-kili-border text-center">
+        <a 
+          href="https://wa.me/6281234567890?text=Halo%20Kala%20Bistro,%20saya%20ingin%20reservasi%20makan%20malam" 
+          target="_blank" 
+          class="btn-gold inline-flex items-center gap-2 py-3 px-8 text-xs uppercase tracking-widest font-semibold"
+        >
+          <i data-lucide="calendar" class="w-4 h-4"></i>
+          <span>Pesan Meja Sekarang</span>
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- D. Gallery Lightbox Modal -->
+  <div id="gallery-lightbox" class="hidden fixed inset-0 z-50 overflow-hidden bg-black/95 flex flex-col justify-between p-4 sm:p-8 animate-[fadeIn_0.25s_ease]">
+    <div class="flex items-center justify-between text-white pb-4">
+      <div>
+        <h4 id="lightbox-title" class="font-serif text-lg text-white"></h4>
+        <p id="lightbox-caption" class="text-xs text-kili-gold"></p>
+      </div>
+      <button id="close-lightbox" class="p-2 text-white/70 hover:text-white" aria-label="Close Lightbox">
+        <i data-lucide="x" class="w-8 h-8"></i>
+      </button>
+    </div>
+
+    <div class="relative flex-1 flex items-center justify-center overflow-hidden">
+      <button id="prev-lightbox" class="absolute left-2 sm:left-6 z-20 p-3 text-white/70 hover:text-white bg-black/40 rounded-full" aria-label="Previous image">
+        <i data-lucide="chevron-left" class="w-8 h-8"></i>
+      </button>
+
+      <img id="lightbox-img" src="" alt="Gallery Preview" class="max-h-[75vh] max-w-[90vw] object-contain rounded-sm shadow-2xl transition-all duration-300" />
+
+      <button id="next-lightbox" class="absolute right-2 sm:right-6 z-20 p-3 text-white/70 hover:text-white bg-black/40 rounded-full" aria-label="Next image">
+        <i data-lucide="chevron-right" class="w-8 h-8"></i>
+      </button>
+    </div>
+
+    <div class="text-center pt-4 text-xs text-white/40">
+      Kli's Hotel Bali • Curated Living Art Space
+    </div>
+  </div>
+
+  <!-- E. Toast Notification -->
+  <div id="toast-notification" class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-500 ease-out bg-kili-charcoal text-white px-5 py-3.5 rounded shadow-2xl border border-kili-gold flex items-center gap-3">
+    <i data-lucide="check-circle" class="w-5 h-5 text-kili-gold"></i>
+    <span id="toast-message" class="text-xs font-medium"></span>
+  </div>
+
+  <!-- F. Persistent Sticky WhatsApp Concierge Button -->
+  <a 
+    href="https://wa.me/6281234567890?text=Halo%20Kli's%20Hotel%20Bali,%20saya%20tertarik%20dengan%20informasi%20reservasi" 
+    target="_blank" 
+    rel="noopener noreferrer" 
+    class="fixed bottom-6 right-6 z-40 bg-[#25D366] text-white p-3.5 rounded-full shadow-2xl hover:scale-110 transition-transform duration-300 flex items-center justify-center group"
+    aria-label="Direct WhatsApp Concierge"
+    title="Chat with Kli's Art Concierge"
+  >
+    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86.173.086.275.072.376-.043.101-.116.433-.506.549-.68.116-.173.231-.145.39-.086s1.011.477 1.184.564.289.13.332.202c.043.073.043.419-.101.824z"/>
+    </svg>
+    <span class="max-w-0 overflow-hidden whitespace-nowrap group-hover:max-w-xs transition-all duration-300 ease-in-out text-xs font-semibold pl-0 group-hover:pl-2">
+      WhatsApp Concierge
+    </span>
+  </a>
+
+  <!-- Custom Script -->
+  <script src="script.js"></script>
+</body>
+</html>
