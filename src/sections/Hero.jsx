@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
-import { ArrowDownRight } from 'lucide-react';
-import { Github } from '../components/BrandIcons';
+import { ArrowDownRight, FileText } from 'lucide-react';
+import { Github, Linkedin } from '../components/BrandIcons';
 import Button from '../components/Button';
 
 export default function Hero({ profile, skills = [] }) {
@@ -13,6 +13,11 @@ export default function Hero({ profile, skills = [] }) {
   };
 
   const hasPhoto = Boolean(profile.photo_url && profile.photo_url.trim());
+  const hasCv = Boolean(profile.cv_url && profile.cv_url.trim());
+  const hasLinkedin = Boolean(profile.linkedin_url && profile.linkedin_url.trim());
+  const hasAvailability = Boolean(
+    profile.availability_status && profile.availability_status.trim()
+  );
 
   return (
     <section id="home" className="pt-20 pb-24 md:pt-28 md:pb-32 border-b border-[#E5E4DF]">
@@ -30,12 +35,21 @@ export default function Hero({ profile, skills = [] }) {
             transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
             className={hasPhoto ? 'lg:col-span-8' : ''}
           >
-            {/* Role Eyebrow */}
-            <div className="inline-flex items-center gap-2.5 mb-6">
-              <span className="w-2 h-2 rounded-full bg-[#2557D6]" aria-hidden="true" />
-              <span className="text-xs font-semibold uppercase tracking-[0.14em] text-[#52525B]">
-                {profile.title}
-              </span>
+            {/* Role Eyebrow + Optional Availability */}
+            <div className="flex flex-wrap items-center gap-3 mb-6">
+              <div className="inline-flex items-center gap-2.5">
+                <span className="w-2 h-2 rounded-full bg-[#2557D6]" aria-hidden="true" />
+                <span className="text-xs font-semibold uppercase tracking-[0.14em] text-[#52525B]">
+                  {profile.title}
+                </span>
+              </div>
+
+              {hasAvailability && (
+                <span className="inline-flex items-center gap-1.5 text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-white border border-[#E5E4DF] text-[#18181B]">
+                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-600" aria-hidden="true" />
+                  {profile.availability_status}
+                </span>
+              )}
             </div>
 
             {/* Editorial Headline */}
@@ -53,7 +67,7 @@ export default function Hero({ profile, skills = [] }) {
             </p>
 
             {/* Primary & Secondary CTAs */}
-            <div className="flex flex-wrap items-center gap-4">
+            <div className="flex flex-wrap items-center gap-3 sm:gap-4">
               <Button
                 variant="primary"
                 size="lg"
@@ -71,15 +85,39 @@ export default function Hero({ profile, skills = [] }) {
                 Diskusi Proyek
               </Button>
 
+              {hasCv && (
+                <a
+                  href={profile.cv_url}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-2 px-4 py-3 text-sm font-medium text-[#18181B] hover:text-[#2557D6] transition-colors"
+                >
+                  <FileText size={16} />
+                  <span>Unduh CV</span>
+                </a>
+              )}
+
               {profile.github_url && (
                 <a
                   href={profile.github_url}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center gap-2 px-4 py-3 text-sm font-medium text-[#52525B] hover:text-[#18181B] transition-colors"
+                  className="inline-flex items-center gap-2 px-3 py-3 text-sm font-medium text-[#52525B] hover:text-[#18181B] transition-colors"
                 >
                   <Github size={16} />
                   <span>GitHub</span>
+                </a>
+              )}
+
+              {hasLinkedin && (
+                <a
+                  href={profile.linkedin_url}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-2 px-3 py-3 text-sm font-medium text-[#52525B] hover:text-[#18181B] transition-colors"
+                >
+                  <Linkedin size={16} />
+                  <span>LinkedIn</span>
                 </a>
               )}
             </div>

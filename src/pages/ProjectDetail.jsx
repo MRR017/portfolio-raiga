@@ -17,7 +17,8 @@ export default function ProjectDetail() {
 
   useEffect(() => {
     window.scrollTo(0, 0);
-    const apiBase = import.meta.env.VITE_API_URL;
+    const apiBase =
+      import.meta.env.VITE_API_URL || (import.meta.env.DEV ? 'http://localhost:8000' : '');
     if (!apiBase) return;
 
     fetch(`${apiBase}/api/projects`)

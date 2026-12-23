@@ -124,8 +124,8 @@ export default function ProjectModal({ project, isOpen, onClose }) {
             )}
 
             {/* Actions */}
-            {(hasDemo || hasGithub) && (
-              <div className="pt-5 border-t border-[#E5E4DF] flex flex-wrap items-center gap-3">
+            <div className="pt-5 border-t border-[#E5E4DF] flex flex-wrap items-center justify-between gap-3">
+              <div className="flex flex-wrap items-center gap-3">
                 {hasDemo &&
                   (isInternalDemo ? (
                     <Link
@@ -160,7 +160,15 @@ export default function ProjectModal({ project, isOpen, onClose }) {
                   </a>
                 )}
               </div>
-            )}
+
+              <Link
+                to={`/project/${project.slug || project.id}`}
+                onClick={onClose}
+                className="text-xs font-semibold text-[#52525B] hover:text-[#2557D6] transition-colors"
+              >
+                Buka Halaman Penuh →
+              </Link>
+            </div>
           </div>
         </motion.div>
       </div>
